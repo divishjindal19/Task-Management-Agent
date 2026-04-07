@@ -38,5 +38,3 @@ The system combines a scalable backend, a responsive frontend, and AI orchestrat
 - n8n (Workflow Automation)
 
 ---
-
-## 📁 Project Structure
